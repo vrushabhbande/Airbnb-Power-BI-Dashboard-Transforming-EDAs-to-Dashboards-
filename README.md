@@ -17,7 +17,8 @@ An end-to-end Power BI case study modeled on Airbnb-style listing and booking da
 The finished report lives at Power BI End to End Project/End to End Project.pbix.
 
 ## Dashboard preview
-Airbnb Executive Overview dashboard
+<img width="1335" height="751" alt="Airbnb_Executive_Overview" src="https://github.com/user-attachments/assets/b46dae91-d235-4eb7-943d-7a76e40d2a96" />
+
 
 Live report
 View the interactive live report here
