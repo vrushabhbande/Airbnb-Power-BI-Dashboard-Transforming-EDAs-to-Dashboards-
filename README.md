@@ -20,5 +20,5 @@ The finished report lives at Power BI End to End Project/End to End Project.pbix
 <img width="1335" height="751" alt="Airbnb_Executive_Overview" src="https://github.com/user-attachments/assets/b46dae91-d235-4eb7-943d-7a76e40d2a96" />
 
 
-Live report
-View the interactive live report here
+## Live report
+[View the interactive live report here](https://app.powerbi.com/view?r=eyJrIjoiZjkzZjZhNDctZDRmOS00ZGEwLWE2YjEtODNlYzY1MWNjOTEzIiwidCI6ImMzOTczYTQ5LWE2ZjQtNDBkMC04YjUwLTRjNDBmZjRlYWJjMiJ9)
